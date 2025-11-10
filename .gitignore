@@ -1,0 +1,23 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+crash.log
+terraform.tfvars
+*.tfvars
+
+# Terraform working directories
+.terraform/
+.terraform.lock.hcl
+
+# AWS credentials or secrets
+*.pem
+*.key
+*.pub
+*.zip
+
+# OS / Editor files
+*.swp
+.DS_Store
+.idea/
+.vscode/
+
